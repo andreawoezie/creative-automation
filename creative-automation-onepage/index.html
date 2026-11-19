@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creative Automation</title>
+  <meta name="description" content="Creative Automation: repetitief werk automatiseren en AI inzetten als creatieve assistent.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Achtergrond: vormen in de paletkleuren die meeschuiven bij het scrollen -->
+  <div class="achtergrond" aria-hidden="true">
+    <i class="v-cirkel links" style="--x: -1%; --y: 14%; --s: 56px; --k: var(--magenta);" data-diep="0.12"></i>
+    <i class="v-driehoek draait" style="--x: 93%; --y: 24%; --s: 44px; --k: var(--paars);" data-diep="0.25"></i>
+    <i class="v-blok" style="--x: 91%; --y: 60%; --s: 36px; --k: var(--oranje);" data-diep="0.18"></i>
+    <i class="v-plus draait links" style="--x: 2%; --y: 48%; --s: 40px; --k: var(--roze);" data-diep="0.3"></i>
+    <i class="v-ster" style="--x: 95%; --y: 86%; --s: 42px; --k: var(--oranje);" data-diep="0.22"></i>
+    <i class="v-halve links" style="--x: -2%; --y: 78%; --s: 64px; --k: var(--rood);" data-diep="0.15"></i>
+    <i class="v-cirkel links" style="--x: 6%; --y: 96%; --s: 22px; --k: var(--paars);" data-diep="0.35"></i>
+    <i class="v-driehoek" style="--x: 87%; --y: 4%; --s: 30px; --k: var(--rood);" data-diep="0.32"></i>
+    <i class="v-blok draait" style="--x: 97%; --y: 40%; --s: 26px; --k: var(--magenta);" data-diep="0.4"></i>
+  </div>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#top">Creative Automation</a>
+      <button class="menu-knop" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav>
+        <ul class="nav" id="nav">
+          <li><a href="#beeldbewerking">Beeld</a></li>
+          <li><a href="#social">Social</a></li>
+          <li><a href="#content">Content</a></li>
+          <li><a href="#web">Web</a></li>
+          <li><a href="#mail">E-mail</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Intro -->
+    <section class="hero" id="intro">
+      <div class="wrap">
+        <h1>
+          <span class="lijn"><span>Creative</span></span>
+          <span class="lijn"><span class="blok">Automation</span></span>
+        </h1>
+        <div class="intro">
+          <p class="laad laad--1">Creative Automation leert je hoe je als digitale vormgever <mark>repetitief werk automatiseert</mark> en <mark class="m-oranje">AI inzet als creatieve assistent</mark>. Je werkt minder met de hand, produceert meer varianten en houdt toch de <mark class="m-paars">controle over het design</mark>.</p>
+          <div class="opdracht laad laad--2">
+            <h3>Periodeopdracht</h3>
+            <p>Doorheen het semester werk je aan een periodeopdracht: een <mark class="m-magenta">volledige marketingcampagne</mark> voor een product, van briefing tot afgewerkte content.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tekst die verschuift bij het scrollen -->
+    <div class="schuifband" aria-hidden="true">
+      <div class="regel" data-schuif="-1">Creative Automation ✦ Creative Automation ✦ Creative Automation ✦ Creative Automation ✦</div>
+      <div class="regel regel--omlijnd" data-schuif="1">Creative Automation ✦ Creative Automation ✦ Creative Automation ✦ Creative Automation ✦</div>
+    </div>
+
+    <div class="wrap">
+      <div class="modules">
+
+        <!-- 01 -->
+        <section class="module reveal" id="beeldbewerking" style="--kleur: var(--magenta); --kleur2: var(--oranje);">
+          <div class="kop">
+            <span class="num">01</span>
+            <h2>Beeldbewerking<br><small>Acties &amp; batch</small></h2>
+          </div>
+          <figure class="beeld" aria-hidden="true">
+            <!-- Foto's op een lopende band door een Photoshop-actie (batch) -->
+            <div class="scene batch" data-speed="0.06">
+              <span class="rail"></span>
+              <div class="band band--in"><div class="rij"><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span></div></div>
+              <div class="band band--uit"><div class="rij"><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span><span class="foto"><i></i></span></div></div>
+              <div class="machine"><span class="lampje"></span><b>▶</b><span class="pers"></span></div>
+            </div>
+            <span class="hint"></span>
+          </figure>
+          <div class="tekst">
+            <p>Je neemt <mark>Photoshop-acties</mark> op die een reeks bewerkingen onthouden: resizen, achtergronden uitbreiden met <mark class="m-paars">generative fill</mark>, een logo plaatsen en exporteren. Met <mark class="m-oranje">batch-verwerking</mark> pas je die actie in één keer toe op een volledige map productfoto's. Zo verwerk je tientallen beelden <mark class="m-roze">consistent</mark>, zonder ze één voor één te openen.</p>
+          </div>
+        </section>
+
+        <!-- 02 -->
+        <section class="module reveal" id="social" style="--kleur: var(--rood); --kleur2: var(--magenta);">
+          <div class="kop">
+            <span class="num">02</span>
+            <h2>Social media<br><small>Figma automation</small></h2>
+          </div>
+          <figure class="beeld" aria-hidden="true">
+            <!-- Spreadsheet vult story, post en banner (bulk create) -->
+            <div class="scene social" data-speed="0.06">
+              <div class="scherm story"><span class="img"></span><span class="tekstlijn"></span><span class="tekstlijn"></span><span class="cta"></span></div>
+              <div class="scherm post"><span class="img"></span><span class="tekstlijn"></span><span class="cta"></span></div>
+              <div class="scherm banner"><span class="img"></span><span class="tekstlijn"></span><span class="cta"></span></div>
+              <div class="scherm sheet"><span class="scan"></span></div>
+              <span class="hart">♥</span>
+            </div>
+            <span class="hint"></span>
+          </figure>
+          <div class="tekst">
+            <p>In <mark class="m-paars">Figma Buzz</mark> bouw je templates voor verschillende formaten, zoals Instagram-posts, stories en display-banners. Via <mark>bulk create</mark> vul je die templates automatisch met data uit een <mark class="m-oranje">CSV- of XLSX-bestand</mark>: titels, taglines, call-to-actions en afbeeldingen. <mark class="m-roze">Eén spreadsheet levert zo een volledige campagne op</mark> in alle formaten, met een consistent design.</p>
+          </div>
+        </section>
+
+        <!-- 03 -->
+        <section class="module reveal" id="content" style="--kleur: var(--roze); --kleur2: var(--paars);">
+          <div class="kop">
+            <span class="num">03</span>
+            <h2>Content generatie<br><small>Weave &amp; Claude Cowork</small></h2>
+          </div>
+          <figure class="beeld" aria-hidden="true">
+            <!-- Prompt typt, beelden en video genereren -->
+            <div class="scene genereer" data-speed="0.06">
+              <div class="prompt"><b>&gt;</b><span class="typ"></span><span class="cursor"></span><span class="vonk"></span></div>
+              <div class="tegel t1"><i></i></div>
+              <div class="tegel t2"><i></i></div>
+              <div class="tegel t3"><i></i></div>
+              <div class="tegel t4"><i></i></div>
+            </div>
+            <span class="hint"></span>
+          </figure>
+          <div class="tekst">
+            <p>Je genereert beelden en video met AI-tools zoals <mark class="m-oranje">Weave</mark>, en leert hoe je met <mark>goede prompts een consistente stijl</mark> bewaakt. Met <mark class="m-paars">Claude Cowork</mark> laat je AI zelfstandig taken uitvoeren op je eigen bestanden: teksten schrijven, documenten opmaken en content plannen. Je ontdekt waar AI je werk versnelt en <mark class="m-rood">waar je zelf moet bijsturen</mark>.</p>
+          </div>
+        </section>
+
+        <!-- 04 -->
+        <section class="module reveal" id="web" style="--kleur: var(--paars); --kleur2: var(--roze);">
+          <div class="kop">
+            <span class="num">04</span>
+            <h2>Vibe coding<br><small>&amp; web</small></h2>
+          </div>
+          <figure class="beeld" aria-hidden="true">
+            <!-- Code links, website bouwt zich op rechts -->
+            <div class="scene web" data-speed="0.06">
+              <div class="venster">
+                <div class="balk"><i></i><i></i><i></i></div>
+                <div class="code"><span data-k="1"></span><span data-k="1"></span><span data-k="3"></span><span data-k="3"></span><span data-k="2"></span><span data-k="4"></span><b>&lt;/&gt;</b></div>
+                <div class="site"><span data-k="1"></span><span data-k="2"></span><span data-k="3"></span><span data-k="4"></span></div>
+              </div>
+            </div>
+            <span class="hint"></span>
+          </figure>
+          <div class="tekst">
+            <p>Met <mark class="m-roze">Claude Code</mark> bouw je websites en tools door in gewone taal te beschrijven wat je wil. Je breidt Claude uit met <mark class="m-oranje">skills</mark>, en via de <mark>Figma MCP-koppeling</mark> laat je Claude ontwerpen genereren in Figma en designs omzetten naar HTML en CSS. Je bouwt zelfs je <mark class="m-rood">eigen Figma-plugin</mark>. Je websites zet je online met <mark class="m-paars">GitHub Pages</mark>.</p>
+          </div>
+        </section>
+
+        <!-- 05 -->
+        <section class="module reveal" id="mail" style="--kleur: var(--oranje); --kleur2: var(--rood);">
+          <div class="kop">
+            <span class="num">05</span>
+            <h2>E-mailmarketing<br><small>&amp; newsletters</small></h2>
+          </div>
+          <figure class="beeld" aria-hidden="true">
+            <!-- Inschrijfformulier → automatisatieflow → inbox -->
+            <div class="scene mail" data-speed="0.06">
+              <div class="kader formulier"><span class="veld"></span><span class="veld"></span><span class="knop"></span></div>
+              <span class="pad"></span>
+              <span class="stap s1"></span>
+              <span class="stap s2"></span>
+              <span class="env"></span><span class="env e2"></span><span class="env e3"></span>
+              <div class="kader inbox"><i></i><i></i><i></i><i></i><span class="teller"></span></div>
+            </div>
+            <span class="hint"></span>
+          </figure>
+          <div class="tekst">
+            <p>In <mark class="m-oranje">MailerLite</mark> bouw je <mark class="m-paars">inschrijvingsformulieren</mark> die je op een website plaatst, ontwerp je e-mailcampagnes en zet je <mark>automatisatieflows</mark> op: een nieuwe inschrijver krijgt bijvoorbeeld automatisch een <mark class="m-roze">reeks welkomstmails</mark>. Zo leer je hoe merken hun publiek opbouwen en blijven bereiken.</p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Creative Automation · DVG2-B · Andrea Derese</span>
+      <span class="swatches" aria-hidden="true">
+        <i style="background:var(--magenta)"></i><i style="background:var(--rood)"></i><i style="background:var(--roze)"></i><i style="background:var(--paars)"></i><i style="background:var(--oranje)"></i>
+      </span>
+    </div>
+  </footer>
+
+</body>
+</html>
